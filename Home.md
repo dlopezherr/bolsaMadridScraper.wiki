@@ -15,8 +15,8 @@ Tabla [**cotizaciones_diarias**](https://github.com/dlopezherr/bolsaMadridScrape
 Véase [main.py](https://github.com/dlopezherr/bolsaMadridScraper/wiki/src---main.py) y [webparser.py](https://github.com/dlopezherr/bolsaMadridScraper/wiki/src---webparser.py).
 
 ### Dependencias y requerimientos previos.
-Se debe tener instalado Google Chrome y añadido al path
-Driver de Google Chrome en el directorio ../res/chromedriver
+* Se debe tener instalado Google Chrome y añadido al path
+* [Driver](https://chromedriver.chromium.org/downloads) de Google Chrome en el directorio ../res/chromedriver 
 
 ## Agradecimientos
 * En primer lugar, se agradece a Bolsa de Madrid la puesta a disposición al público general de información de máxima calidad y actualizada diariamente. El objeto de este proyecto ha cubierto una mínima parte de todos los datos que podrían recopilarse de forma periódica para obtener un conocimiento profundo sobre las empresas cotizadas de la bolsa de Madrid, ya que adicionalmente se dispone en el sitio web de
