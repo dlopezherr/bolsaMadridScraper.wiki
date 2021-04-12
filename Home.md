@@ -21,4 +21,4 @@ Ofrece la información general sobre las empresas identificadas en un fichero _C
 ## market_price.csv
 Ofrece la información detallada sobre los valores de cotización en un fichero _CSV_ delimitado por "," sin cabeceras, presentando los siguientes campos (en el orden indicado): "isin", "fecha", "valor_cierre", "valor_referencia", "volumen_titulos_negociados", "efectivo_titulos_negociados", "valor_ultimo", "valor_maximo", "valor_minimo", "valor_medio" 
 # Documentación
-El documento "TCVD_Practica1.pdf" ofrece documentación detallada sobre la solución: contexto, decripción del conjunto de datos, representación gráfica, contenido, agradecimientos, inspiración y licencia.
+El documento "TCVD_Practica1.pdf" ofrece documentación detallada sobre la solución: contexto, descripción del conjunto de datos, representación gráfica, contenido, agradecimientos, inspiración y licencia.
