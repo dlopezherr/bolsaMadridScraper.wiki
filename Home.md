@@ -12,8 +12,8 @@ A continuación, se describe el contenido de cada uno de ellos.
 ## Script std out.txt
 Informa del número de registros a analizar en base al número de empresas identificadas en la tabla principal. Si se identifican errores (por ejemplo, por _timeout_), también se detallan.
 ## corporation.csv
-ES0125220311,"ACCIONA,S.A.","Mat.Basicos, Industria y Construcción - Construcción",Mercado Continuo,IBEX 35®
+Ofrece la información general sobre las empresas identificadas en un fichero _CSV_ delimitado por "," sin cabeceras, presentando los siguientes campos (en el orden indicado): "isin", "nombre", "sector - subsector", "mercado", "indices"
 ## market_price.csv
-MXP000511016,09/04/2020,"0,3300","0,2460",3.367,"1.118,77","0,3300","0,3400","0,3300","0,3323"
+Ofrece la información detallada sobre los valores de cotización en un fichero _CSV_ delimitado por "," sin cabeceras, presentando los siguientes campos (en el orden indicado): "isin", "fecha", "valor_cierre", "valor_referencia", "volumen_titulos_negociados", "efectivo_titulos_negociados", "valor_ultimo", "valor_maximo", "valor_minimo", "valor_medio" 
 # Documentación
-
+El documento "TCVD_Practica1" ofrece documentación detallada sobre la solución: contexto, decripción del conjunto de datos, representación gráfica, contenido, agradecimientos, inspiración y licencia.
