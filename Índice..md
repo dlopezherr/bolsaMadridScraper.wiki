@@ -10,7 +10,7 @@ Tabla [**cotizaciones_diarias**](https://github.com/dlopezherr/bolsaMadridScrape
 
 ## Scraper. 
 **bolsaMadridScraper** permite obtener información detallada sobre las empresas que cotizan en la bolsa de Madrid y sus valores de cotización diarios. 
-Véase [main.py](https://github.com/dlopezherr/bolsaMadridScraper/wiki/src---main.py) y [webparser.py](https://github.com/dlopezherr/bolsaMadridScraper/wiki/src---webparser.py)
+Véase [main.py](https://github.com/dlopezherr/bolsaMadridScraper/wiki/src---main.py) y [webparser.py](https://github.com/dlopezherr/bolsaMadridScraper/wiki/src---webparser.py).
 
 ### Dependencias y requerimientos previos.
 Se debe tener instalado Google Chrome y añadido al path
