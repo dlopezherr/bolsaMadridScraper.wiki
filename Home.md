@@ -1,8 +1,12 @@
 # Dependencias y requerimientos previos
 * Librerías:
 * Se debe tener instalado Google Chrome y añadido al path el driver de Google Chrome en el directorio _../res/chromedriver_
-
-
+# Estructura de carpetas y ficheros
+La estructura de carpetas y ficheros dispone de los siguientes elementos:
+* data_scraped (carpeta): contiene los ficheros de salida que genera la solución. En la sección "Salida" se explican en detalle.
+* src (carpeta): contiene los ficheros con extensión "py" que contienen el código de la solución. El fichero principal es "main.py"
+* LICENSE: fichero que contiene la definición de la licencia de la solución
+* "TCVD_Practica1.pdf"
 # Salida
 La solución genera 3 ficheros de salida:
 * Script std out.txt
@@ -16,4 +20,4 @@ Ofrece la información general sobre las empresas identificadas en un fichero _C
 ## market_price.csv
 Ofrece la información detallada sobre los valores de cotización en un fichero _CSV_ delimitado por "," sin cabeceras, presentando los siguientes campos (en el orden indicado): "isin", "fecha", "valor_cierre", "valor_referencia", "volumen_titulos_negociados", "efectivo_titulos_negociados", "valor_ultimo", "valor_maximo", "valor_minimo", "valor_medio" 
 # Documentación
-El documento "TCVD_Practica1" ofrece documentación detallada sobre la solución: contexto, decripción del conjunto de datos, representación gráfica, contenido, agradecimientos, inspiración y licencia.
+El documento "TCVD_Practica1.pdf" ofrece documentación detallada sobre la solución: contexto, decripción del conjunto de datos, representación gráfica, contenido, agradecimientos, inspiración y licencia.
