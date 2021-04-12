@@ -1,6 +1,7 @@
-## Formato
-El fichero contiene la primera tabla del dataset en formato CSV.
+## Contenido
+El fichero **corporation.csv** contiene la primera tabla del dataset en formato CSV.
 
+## Formato
 El separador de campos es la coma (,) y no incluye encabezados.
 
 ## Campos
