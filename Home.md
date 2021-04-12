@@ -12,6 +12,7 @@ La solución genera 3 ficheros de salida:
 * Script std out.txt
 * corporation.csv
 * market_price.csv
+
 A continuación, se describe el contenido de cada uno de ellos.
 ## Script std out.txt
 Informa del número de registros a analizar en base al número de empresas identificadas en la tabla principal. Si se identifican errores (por ejemplo, por _timeout_), también se detallan.
